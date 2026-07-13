@@ -1,0 +1,10 @@
+{
+  "name": "期末英语救命包",
+  "short_name": "英语救命包",
+  "description": "四单元单选、段落匹配、错题本与完整解析",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#0f766e",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
